@@ -13,4 +13,4 @@ flowchart TD
 
 The full application and public demo are separate environments; accounts and work records are not synchronized. Server-side role checks, transactional capacity enforcement, submission idempotency and version history protect the submission workflow. The demo uses fictional data. The full application supports organization moderation and assigned mentors.
 
-The pilot has not been validated in production. This document describes the team implementation, not code included in this portfolio repository.
+The pilot has not been validated in production. This document describes the imported team implementation.

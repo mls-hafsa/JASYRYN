@@ -1,0 +1,17 @@
+**
+!frontend/
+!frontend/**
+!backend/
+!backend/**
+!scripts/
+!scripts/entrypoint.sh
+**/node_modules
+**/dist
+**/.env*
+**/staticfiles
+**/__pycache__
+**/*.py[cod]
+**/.venv
+**/*.sqlite*
+**/*.log
+**/*.pem

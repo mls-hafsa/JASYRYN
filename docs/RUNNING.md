@@ -1,6 +1,6 @@
 # Running the original application
 
-These instructions require an authorized copy of the original team source. They cannot be executed from this documentation-only repository.
+This repository now includes the authorized application snapshot. The following commands are inherited from the original team's instructions; this import has not been independently run.
 
 Prerequisites: Python 3.10+, Docker with Compose v2. In the source directory containing compose.yaml:
 

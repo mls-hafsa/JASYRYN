@@ -1,0 +1,150 @@
+/* A single reading width for forms, assignment briefs and reviews. */
+.task .page,.workspace .page,.match .page,.auth.page{padding-top:16px}
+.task .page>.back,.match .page>.back,.auth.page>.back{margin-bottom:14px}
+.taskHead{display:grid;grid-template-columns:minmax(0,1fr) 28%;align-items:stretch;background:var(--forest);color:var(--paper);border-radius:14px;overflow:hidden;margin-bottom:30px}
+.taskHead .stack{padding:26px 32px;gap:14px}
+.taskHead h1,.taskHead .meta{color:inherit}
+.taskHead .eyebrow{color:var(--honey)}
+.taskHead .taskArt{border-radius:0}
+.taskHead .taskArt svg{height:150px}
+.task .wide{gap:clamp(22px,3.5vw,54px)}
+.task .wide aside{gap:14px;padding:24px}
+.task dd{max-width:60%}
+.task dl>div{padding:8px 0}
+.brief h2,.writing h3,.reviewBody h3,.orgInsights h3,.mentor .reviewQueue>h3{display:flex;align-items:center;gap:10px}
+.brief h2{font:560 21px/1.3 var(--sans);letter-spacing:-.024em;margin:0 0 12px}
+.brief h2:not(:first-child){margin-top:26px}
+.brief .guestAccess{margin-top:24px}
+.brief .intro{font-size:17px}
+.brief h2 svg,.writing h2 svg,.writing h3 svg,.reviewBody h3 svg,.mentor .reviewQueue>h3 svg{color:var(--green);width:23px;height:23px}
+.guestAccess{border-radius:0;border-left:3px solid var(--gold);font-size:15px;background:#f1e9d6}
+.workspace .page{gap:22px}
+.workTitle .meta{margin-top:0}
+.writing{gap:clamp(24px,4vw,58px)}
+.writing article{gap:15px}
+.writing h2 svg{margin-right:12px;vertical-align:baseline}
+.writing h3{margin-top:12px}
+.writing .notice{display:flex;align-items:start;gap:12px;color:var(--forest);background:#e0ebdf}
+.writing .notice svg{margin-top:2px}
+.writing form{border-top:4px solid var(--green)}
+.writing textarea,.reviewBody textarea{line-height:1.55;resize:vertical;background:#fff}
+.writing .selfCheck{border-color:var(--green);color:var(--forest)}
+.completion{color:var(--green);font-size:14px;font-weight:500;font-variant-numeric:tabular-nums}
+.completion svg{margin-right:8px}
+.completion progress{display:block;width:100%;height:6px;margin-top:10px;appearance:none;border:none;background:var(--wash);border-radius:3px;overflow:hidden;accent-color:var(--green)}
+progress::-webkit-progress-bar{background:transparent}
+progress::-webkit-progress-value{background:var(--green);transition:width .2s}
+progress::-moz-progress-bar{background:var(--green)}
+.history article{gap:16px}
+.history h4,.changeRow h4{font-size:15px;color:var(--forest);margin-bottom:4px}
+.history article>div:first-child{padding-bottom:16px;border-bottom:1px solid #123d3233}
+.history .annotation{background:#e0ecdf}
+.compare{padding:10px 0}
+.compare summary{font-size:18px;color:var(--forest)}
+.changeRow>div{padding:14px 20px;background:var(--white)}
+.changeRow>div:last-child{background:var(--wash)}
+.nextWork,.auth .accent,.reviewHead{background:var(--forest);border-color:var(--forest);color:var(--paper)}
+.nextWork h2,.reviewHead h2,.auth .accent h2,.auth .accent p{color:var(--paper)}
+.nextWork p,.reviewHead p{color:#d1e4d9;margin-top:10px}
+.nextWork .eyebrow,.reviewHead .eyebrow{color:var(--honey)}
+.nextWork a.dark,.auth .accent .btn.dark{background:var(--honey);color:var(--forest);border-color:var(--honey)}
+.nextWork a.dark:hover,.auth .accent .btn.dark:hover:enabled{background:#ffe2ab;color:var(--forest)}
+.nextWork>div{flex:1 1 54%}
+.workList .actions{gap:8px}
+.workList .actions .btn{border-color:transparent}
+.workList .actions .btn span{font-variant-numeric:tabular-nums}
+.workList .actions .btn[aria-pressed=true]{background:var(--forest)}
+.workRow{gap:20px}
+.workRow:hover{background:var(--white)}
+.skills{border-top:0;background:var(--wash);padding:24px;border-radius:12px}
+.skills li{color:var(--forest)}
+.demo{display:flex;flex-direction:row;flex-wrap:wrap;align-items:center;column-gap:24px;row-gap:0;background:#eee9d9;padding:10px 18px}
+.demo>span{flex:1 1 300px}
+.demo details[open]{flex-basis:100%}
+.demo .link{color:var(--forest)}
+/* Account access and full-version author tools */
+.auth .split{align-items:stretch}
+.auth .accent{gap:17px}
+.auth .accent small{color:#d4e2dc}
+.auth .accent .btn:not(.dark):enabled:hover{background:#225543;border-color:var(--paper)}
+.auth .accent input:focus{outline-color:var(--honey)}
+.auth form>.link{align-self:start}
+.auth form>.link:last-child{align-self:center}
+.auth .solo .paper{border-top:5px solid var(--forest)}
+.auth .tabs button{flex:1}
+.how .step{padding:16px 0 24px}
+.how .step em,.orgGuide .step em{font-style:normal;font-variant-numeric:tabular-nums;color:#836025}
+.how h1{padding-bottom:16px;border-bottom:2px solid var(--forest)}
+.initial [role=status]{color:var(--green)}
+.initial .spin{margin-right:8px}
+.builderGuide{padding:0}
+.builderGuide .taskArt{height:165px}
+.builderGuide .taskArt svg{height:165px}
+.org .orgInsights{border:none;border-radius:14px;padding:26px 32px;background:var(--forest)}
+.org .orgInsights h3,.org .orgInsights dd{color:var(--paper)}
+.org .orgInsights dt,.org .orgInsights small{color:#d9e5dc}
+.org .orgInsights dl{margin:24px 0;gap:0}
+.org .orgInsights dl>div{padding:0 12px 0 16px;border-left:1px solid #f8f5ed44;justify-content:start}
+.org .orgInsights dd{font:520 26px/1.3 var(--serif);order:-1}
+.org .orgInsights .completion{margin:12px 0 14px;color:var(--honey)}
+.org .orgInsights progress{background:#ffffff38;accent-color:var(--honey)}
+.org .orgInsights progress::-webkit-progress-value{background:var(--honey)}
+.org .orgInsights progress::-moz-progress-bar{background:var(--honey)}
+.orgStatus:last-child{border:0;padding-bottom:0}
+.consent .checks{padding-block:15px;border-block:1px solid var(--line)}
+.consent .checks+.notice{margin-top:0}
+.mentor .reviewQueue{min-width:0}
+.mentor .queueItem{padding:16px 14px;border-radius:0;gap:8px}
+.mentor .queueItem>span{min-width:0}
+.mentor .queueItem[aria-pressed=true]{background:#dfeadd;box-shadow:inset 4px 0 var(--green)}
+.mentor .queueItem strong{color:var(--forest)}
+.reviewHead{padding:22px 24px;border-radius:12px}
+.mentor .reviewCriteria{border:0;padding:4px 0}
+.mentor .reviewCriteria li{padding-left:4px}
+.mentor .reviewHead .overdue{color:#ffdc97}
+@media(min-width:961px) and (min-height:675px){
+ .reviewQueue{position:sticky;top:24px;max-height:calc(100dvh - 42px);overflow:auto}
+}
+@media(max-width:1100px){
+ .org .orgInsights dl{row-gap:18px}
+ .task .wide aside{padding:20px}
+ .task .wide dl>div{font-size:14px;gap:10px}
+}
+@media(max-width:960px){
+ .task .wide,.writing,.queue{grid-template-columns:minmax(0,1fr)}
+ .taskHead .stack{padding:20px}
+ .taskHead .taskArt svg{height:118px}
+ .task .wide,.writing{max-width:740px;margin:auto}
+ .builderGuide .taskArt{display:none}
+ .reviewBody{min-width:0}
+ .auth .split:not(.solo){grid-template-columns:minmax(0,1fr)}
+ .reviewQueue{max-height:45dvh;overflow:auto}
+}
+@media(max-width:720px){
+ .taskHead{grid-template-columns:1fr;margin-bottom:22px}
+ .taskHead .taskArt{display:none}
+ .taskHead .eyebrow{font-size:11px}
+ .taskHead .stack{gap:12px}
+ .task .page,.workspace .page,.match .page,.auth.page{padding-top:8px}
+ .task .page>.back,.match .page>.back,.auth.page>.back{margin-bottom:8px}
+ .workTitle{gap:8px}
+ .workTitle h1{width:100%}
+ .page .brief h2{font-size:19px}
+ .brief h2:not(:first-child){margin-top:20px}
+ .guestAccess{padding:12px 14px;font-size:14px}
+ .workspace .page{gap:16px}
+ .writing h2 svg{width:19px;height:19px}
+ .writing .notice{padding:15px}
+ .history article{padding:18px}
+ .reviewHead,.org .orgInsights,.skills{padding:18px}
+ .org .orgInsights dd{font-size:22px}
+ .org .orgInsights dl>div{padding-inline:10px}
+ .workList .actions{gap:3px}
+ .workList .actions .btn{font-size:14px;padding:8px}
+ .demo{padding:14px}
+ .demo>span{flex-basis:100%}
+ .workRow{gap:10px;padding:18px 0}
+ .nextWork .btn{width:100%}
+ .workRow div+div{width:100%}
+ .header .langs button{min-width:42px}
+}

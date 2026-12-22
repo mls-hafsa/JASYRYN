@@ -1,6 +1,6 @@
 # HTTP API overview
 
-Reference for the original Django implementation; the portfolio repository does not host this API.
+Reference for the original Django implementation; the application can be run locally using the instructions in RUNNING.md.
 
 Begin with GET /api/state?lang=ru or lang=kk. Subsequent operations use POST /api/{operation}?lang=ru with JSON, session cookies and X-CSRFToken. Refresh the CSRF cookie after login.
 

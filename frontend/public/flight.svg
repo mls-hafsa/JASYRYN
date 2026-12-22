@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 480" fill="none">
+ <defs>
+  <pattern id="ink" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(28)">
+   <path stroke="#092f27" stroke-opacity=".36" d="M1 0v5"/>
+  </pattern>
+  <pattern id="sky" width="4" height="4" patternUnits="userSpaceOnUse">
+   <circle cx="2" cy="2" r=".8" fill="#ffd99a" opacity=".34"/>
+  </pattern>
+  <pattern id="glint" width="10" height="7" patternUnits="userSpaceOnUse">
+   <path stroke="#ffefbe" d="M0 1h10" opacity=".47"/>
+  </pattern>
+  <path id="star" fill="#ffe4aa" d="M0-9Q1-1 7 0 1 1 0 9-1 1-7 0-1-1 0-9"/>
+  <g id="fir" fill="currentColor">
+   <path d="M0 0-2-17-20-12-12-24-18-22-7-40-14-37-5-55-10-54-4-68-6-67 0-90 7-66 4-68 12-51 7-54 16-34 8-37 21-16 14-20 19-13 2-17 2 0Z"/>
+   <path d="M0-86-5-68-2-72-9-54-4-58-13-39-6-45-17-24-7-31-18-14-4-20Z" fill="#9cbb8c" opacity=".25"/>
+  </g>
+  <g id="house">
+   <path fill="#ebd8aa" d="M0 0v-24l18-18 18 18V0Z"/>
+   <path fill="#6c9074" d="M36 0v-24h38V0Z"/>
+   <path fill="#163e32" d="M-4-23 17-45h44l17 22H34L17-41-1-22Z"/>
+   <path stroke="#f5c771" stroke-width="2" d="m-4-22 21-22h42"/>
+   <path fill="#153b32" d="M6-19h6v8H6zm12 4h9V0h-9zm28-4h6v9h-6zm13 0h6v9h-6z"/>
+   <path fill="#d6a759" d="M47-18h4v7h-4zm13 0h4v7h-4z"/>
+  </g>
+ </defs>
+ <!-- The upper sky and the sun are printed with different screens. -->
+ <circle cx="535" cy="293" r="244" fill="url(#sky)" opacity=".25"/>
+ <g stroke="#e7d295" opacity=".36">
+  <circle cx="535" cy="293" r="245" stroke-width=".8"/>
+  <circle cx="535" cy="293" r="216" stroke-dasharray="1 5"/>
+  <path d="M116 387Q508 94 827 111M614-9Q600 157 788 281" opacity=".5"/>
+ </g>
+ <circle cx="535" cy="293" r="161" fill="#e4b768"/>
+ <circle cx="535" cy="293" r="161" fill="url(#glint)"/>
+ <use href="#star" x="291" y="105"/><use href="#star" x="675" y="92"/>
+ <use href="#star" x="760" y="164"/><use href="#star" x="359" y="59"/>
+ <circle cx="289" cy="190" r="2" fill="#f3ce8b"/><circle cx="712" cy="55" r="1.5" fill="#f3ce8b"/>
+ <circle cx="769" cy="222" r="2" fill="#f3ce8b"/><circle cx="200" cy="270" r="1.5" fill="#f3ce8b"/>
+ <path fill="#f8e9c7" d="M625 202q6-8 16-6 10-15 23-11 26-35 49 2 13-3 19 5 20-1 23 10ZM254 255q5-6 19-6 13-27 35-10 10-3 16 6 17-2 22 10Z"/>
+ <path stroke="#ebcb91" d="M690 210h103m-38 7h21m-540 45h74m25 0h33"/>
+ <!-- Further ridges and the fields in the valley -->
+ <path fill="#7fa58b" d="m227 343 142-69 33 9 36-21 32 9 76-44 32 14 37-35 61 44 80-8 72-37v180Z"/>
+ <path fill="#e0ca91" d="m369 274 33 9 36-21 32 9 76-44-29 28-22 4-58 33 5-19-34 17Zm152-1 94-67-12 24 4 9-47 11-21 22Z"/>
+ <path fill="#4a8876" d="M229 367q35-43 164-62t121-19q61-30 129-21t105-24q81-39 137-32v184Z"/>
+ <path fill="url(#ink)" d="M229 367q35-43 164-62t121-19q61-30 129-21t105-24q81-39 137-32v184Z"/>
+ <path fill="#a3b274" d="M244 390q41-39 241-63c190-2 189-70 428-61v142Z"/>
+ <path fill="#e4c678" d="M252 386q80-36 197-41 74-3 133-29-60 35-163 42T252 386Z"/>
+ <path fill="#32755d" d="M275 409c258-34 294-24 398-81 49-27 98-57 155-58v156Z"/>
+ <g color="#255946">
+  <use href="#fir" transform="translate(592 343) scale(.52)"/>
+  <use href="#fir" transform="translate(611 342) scale(.71)"/>
+  <use href="#fir" transform="translate(628 340) scale(.45)"/>
+  <use href="#fir" transform="translate(685 326) scale(.5)"/>
+  <use href="#fir" transform="translate(725 310) scale(.42)"/>
+ </g>
+ <use href="#house" transform="translate(502 342) scale(.65)"/>
+ <use href="#house" transform="translate(538 349)"/>
+ <use href="#house" transform="translate(643 333) scale(.72)"/>
+ <path fill="#658e57" d="M261 413c96-50 210-51 276-65s124 12 174-16q76-46 115-51v200H274Z"/>
+ <path fill="#efce82" d="M517 480c-37-41-166-53-111-79 38-18 176-22 139-53h9c52 30-57 41-105 59-35 13 102 36 149 73Z"/>
+ <path fill="#e3b35d" d="M449 407c49-18 157-29 105-59 40 30-74 37-118 59-31 13 71 31 117 73h45c-47-37-184-60-149-73Z"/>
+ <g stroke="#f3cf76" stroke-width="1.3" opacity=".66">
+  <path d="M529 407q125-6 255-90M551 420q124-9 237-92M576 436q95-2 189-77M601 455q79-9 146-56"/>
+ </g>
+ <!-- Foreground -->
+ <path fill="#195142" d="M0 480q148-16 251-83c52-34 110-50 162-43q-35 18-48 50Z"/>
+ <g color="#195142">
+  <use href="#fir" transform="translate(360 373) scale(.91)"/>
+  <use href="#fir" transform="translate(380 374) scale(.71)"/>
+  <use href="#fir" transform="translate(332 387) scale(.65)"/>
+  <use href="#fir" transform="translate(298 393) scale(.51)"/>
+ </g>
+ <path d="M29 481q128-36 233-68 135-42 217 68Z" fill="#0c302a"/>
+ <path d="M43 480q184-66 327-59-122 9-195 59Z" fill="url(#sky)" opacity=".66"/>
+ <g color="#0c302a">
+  <use href="#fir" transform="translate(266 439) scale(1.38)"/>
+  <use href="#fir" transform="translate(217 459) scale(.99)"/>
+  <use href="#fir" transform="translate(186 461) scale(.51)"/>
+  <use href="#fir" transform="translate(309 442) scale(.75)"/>
+ </g>
+ <path fill="#123d32" d="M473 436c104 9 158-43 242-88q71-38 110-36v172H676Z"/>
+ <path fill="#0c302a" d="M567 483q163-95 256-81v81Z"/>
+ <g color="#123d32">
+  <use href="#fir" transform="translate(751 365) scale(1.48)"/>
+  <use href="#fir" transform="translate(709 375) scale(.84)"/>
+  <use href="#fir" transform="translate(680 390) scale(.6)"/>
+  <use href="#fir" transform="translate(785 350) scale(1.09)"/>
+ </g>
+ <g color="#0c302a">
+  <use href="#fir" transform="translate(808 446) scale(2.8)"/>
+  <use href="#fir" transform="translate(734 446) scale(1.43)"/>
+  <use href="#fir" transform="translate(693 447) scale(.95)"/>
+  <use href="#fir" transform="translate(635 475) scale(.71)"/>
+ </g>
+ <g stroke="#dbbc83" opacity=".6">
+  <path d="M142 479q139-41 254-31M224 482q120-32 188-28M293 483q66-24 130-21M599 480q83-35 156-36M655 482q80-26 136-17"/>
+ </g>
+ <!-- Flight path and folded wings -->
+ <path d="M139 337C280 316 414 111 331 145c-76 30 43 109 140 9" stroke="#f7d99d" stroke-width="2" stroke-linecap="round" stroke-dasharray="7 8"/>
+ <g transform="translate(408 101) rotate(-8)">
+  <path fill="#fff4d6" d="M0 24 217-18 82 67Z"/>
+  <path fill="#ae834f" d="M82 67 217-18 85 115Z"/>
+  <path fill="#f1c78b" d="M85 115 99 74 217-18Z"/>
+  <path fill="#fffbed" d="M99 74 217-18 165 130Z"/>
+  <path fill="#f1deb7" d="M99 74 217-18 128 98Z"/>
+  <path stroke="#fff" stroke-width="1.5" d="M165 130 217-18 0 24"/>
+ </g>
+</svg>

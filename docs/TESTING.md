@@ -13,4 +13,4 @@ docker compose exec -T web python manage.py check
 docker compose exec -T web python manage.py test core
 ```
 
-No production load or real pilot impact is claimed. The public deployment was not tested in the historical final-design report. Test sources are not included in this portfolio repository.
+No production load or real pilot impact is claimed. The public deployment was not tested in the historical final-design report. Test sources are included under backend/core and tests/.
