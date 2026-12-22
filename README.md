@@ -47,3 +47,14 @@ This repository is a portfolio case study. The original team source code remains
 ## Русский
 
 JASYRYN — двуязычная платформа профориентации школьников Казахстана. Ученик выбирает профессиональную пробу, выполняет задание, получает обратную связь и дорабатывает решение. Проект создан командой TIGRESSES в рамках YouthEra Hackathon 2026 и вошёл в ТОП-15 финалистов.
+
+## Technical documentation
+
+- [Architecture diagram](docs/ARCHITECTURE.md)
+- [HTTP API overview](docs/API.md)
+- [Local setup instructions](docs/RUNNING.md)
+- [Historical test report and test commands](docs/TESTING.md)
+
+## Demonstration
+
+[Original educational demo](https://jasyryn-tigresses.beneficialfluke4.chatgpt.site/) (external team deployment; current availability and version are not independently verified). Use fictional data only.
